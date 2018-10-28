@@ -1,0 +1,15 @@
+## Offical assignment:
+
+Travel Agency needs a system for online holidays booking. The system should store information about these entities:
+* Trip - date from, date to, destination, number of available trips, assigned Excursions the clients could make on this trip
+* Excursion - date and duration, description, destination, price
+* Customer - personal data
+* Reservation - for each customer it should be stored, what trips with which excursions he has reserved
+
+Usage: Customer can browse trips catalogue, he can make reservations where he can also choose optional excursions on his trip. Administrator can use administrative interface for managing trips and excursions (CRUD) and also an ability to list all customers and reservations.
+
+## Use case diagram:
+![](wikiResources/TravelAgencyUC.png)
+
+## Class diagram for entities:
+![](wikiResources/ClassDiagram.jpg)
