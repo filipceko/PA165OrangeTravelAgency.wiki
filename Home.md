@@ -9,7 +9,7 @@ Travel Agency needs a system for online holidays booking. The system should stor
 Usage: Customer can browse trips catalogue, he can make reservations where he can also choose optional excursions on his trip. Administrator can use administrative interface for managing trips and excursions (CRUD) and also an ability to list all customers and reservations.
 
 ## Use case diagram:
-![](wikiResources/TravelAgencyUC.png)
+![](PA165OrangeTravelAgency/wikiResources/ClassDiagram.jpg)
 
 ## Class diagram for entities:
 ![](wikiResources/ClassDiagram.jpg)
